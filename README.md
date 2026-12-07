@@ -1,11 +1,11 @@
 # Hi, I'm Konstantinos 👋
 
-AI/ML Research Engineer at Orfium.
+Currently I work at the intersection of AI & Music as an AI/ML Research Engineer at Orfium, a Music Rights Technology company.
 
-## 🤖 What I do
+## 🤖 What I do (or did!)
 - Design and build **AI Agents** and multi-agent pipelines
-- Work with **RAG systems**, LLMs, and agentic frameworks
 - Bridge the gap between research and production AI
+- Work with **RAG systems**, LLMs, and agentic frameworks
 
 ## 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
